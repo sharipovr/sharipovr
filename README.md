@@ -2,7 +2,7 @@
 
 Backend and platform engineer with 15+ years of experience. I build Go and .NET services, event-driven distributed systems, and Kubernetes platforms.
 
-- **Day job:** platform architecture and technical roadmap for 30+ Go microservices on AKS, with NATS JetStream, gRPC, PostgreSQL and OpenTelemetry
+- **Day job:** platform architecture and technical roadmap for a Go microservices platform on AKS, with NATS JetStream, gRPC, PostgreSQL and OpenTelemetry
 - **Side projects:** infrastructure for AI agents and LLMs (MCP gateway, LLM usage tracking) and distributed services in Go
 - **Find me on:** [LinkedIn](https://linkedin.com/in/rustsharp)
 
